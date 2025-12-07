@@ -1,0 +1,969 @@
+Description: 2023 only, adding demographics
+Samples selected:
+      2023 NHIS
+File Type:                    rectangular
+Case Selection:               No
+  Variable                         Columns        Len   2023    
+  YEAR                         H   1-4            4     X       
+  SERIAL                       H   5-10           6     X       
+  STRATA                       H  11-14           4     X       
+  PSU                          H  15-17           3     X       
+  NHISHID                      H  18-31          14     X       
+  PERNUM                       P  32-33           2     X       
+  NHISPID                      P  34-49          16     X       
+  HHX                          P  50-56           7     X       
+  SAMPWEIGHT                   P  57-68          12     X       
+  ASTATFLG                     P  69              1     X       
+  CSTATFLG                     P  70              1     X       
+  AGE                          P  71-73           3     X       
+  SEX                          P  74              1     X       
+  SEXORIEN                     P  75              1     X       
+  MARSTCUR                     P  76              1     X       
+  MARSTLEG                     P  77-78           2     X       
+  PAR1MARCUR                   P  79              1     X       
+  PAR2MARCUR                   P  80              1     X       
+  PAR1MARLEG                   P  81-82           2     X       
+  PAR2MARLEG                   P  83-84           2     X       
+  MARRIEDEV                    P  85              1     X       
+  SPOUSESEX                    P  86              1     X       
+  SPOUSAGE                     P  87-88           2     X       
+  PRTNRSEX                     P  89              1     X       
+  PRTNRAGE                     P  90-91           2     X       
+  FAMSIZECAT                   P  92-93           2     X       
+  RACENEW                      P  94-96           3     X       
+  HISPETH                      P  97-98           2     X       
+  HISPRACE                     P  99-100          2     X       
+  YRSINUSG                     P 101              1     X       
+  HISPYN                       P 102              1     X       
+  SASPPHISP                    P 103              1     X       
+  SAMEHISPCP                   P 104              1     X       
+  SAMEHISPP                    P 105              1     X       
+  USBORN                       P 106-107          2     X       
+  CITIZEN                      P 108              1     X       
+  SASPPRACE                    P 109              1     X       
+  SAMERACECP                   P 110              1     X       
+  SAMERACEP                    P 111              1     X       
+  EDUC                         P 112-114          3     X       
+  CPI2009                      P 115-118          4     X       
+  OWNERSHIP                    P 119-120          2     X       
+  LOWRENT                      P 121              1     X       
+  HOUYRSLIV                    P 122              1     X       
+  HOUSCOSTS1Y                  P 123              1     X       
+  HYPERTENYR                   P 124              1     X       
+  YDELAYMENTAL                 P 125              1     X       
+  DPCOUNSEL                    P 126              1     X       
+  MHRX                         P 127              1     X       
+  ANXIETYEV                    P 128              1     X       
+  WORFREQ                      P 129              1     X       
+  WORRX                        P 130              1     X       
+  WORFEELEVL                   P 131              1     X       
+  GADANX                       P 132              1     X       
+  GADWORCTRL                   P 133              1     X       
+  GADSCREEN                    P 134              1     X       
+  DEPFREQ                      P 135              1     X       
+  DEPRX                        P 136              1     X       
+  DEPFEELEVL                   P 137              1     X       
+  PHQSCREEN                    P 138              1     X       
+  PHQINTR                      P 139              1     X       
+  PHQDEP                       P 140              1     X       
+  SAWMENT                      P 141              1     X       
+  SUPPORTCOMM                  P 142              1     X       
+  SATISFIED                    P 143-144          2     X       
+  VOLWORKYR                    P 145              1     X       
+  VOLOTHER                     P 146              1     X       
+  CIVMTG                       P 147              1     X       
+  CIVVOTE                      P 148              1     X       
+  DISRESPCT                    P 149              1     X       
+  DISSERV                      P 150              1     X       
+  DISSMART                     P 151              1     X       
+  DISFEAR                      P 152              1     X       
+  DISTHREAT                    P 153              1     X       
+  VIGINSULT                    P 154              1     X       
+  VIGAPPEAR                    P 155              1     X       
+  VIGSAY                       P 156              1     X       
+  VIGAVOID                     P 157              1     X       
+  VIOLENEV                     P 158              1     X       
+  JAILEV                       P 159              1     X       
+  MENTDEPEV                    P 160              1     X       
+  ALCDRUGEV                    P 161              1     X       
+  ADLTPUTDOWN                  P 162              1     X       
+  UNFAIRRACE                   P 163              1     X       
+  BASENEED                     P 164              1     X       
+
+Variable Availability Key:
+All Years X - available in this sample
+All Years . - not available in this sample
+
+RECTYPE   Record type
+H         Household
+P         Person
+I         Injury
+X         Condition
+D         Dr. visits
+A         Hospital record
+M         Prescribed medicine
+O         Non-prescribed medicine
+S         X-ray record
+Z         Poison record
+V         Motor vehicle person accident
+G         Pregnancy
+Y         Soa/condtion
+L         Vitamin/mineral
+B         Disability condition
+
+ASTATFLG            Sample adult flag
+0                   NIU
+1                   Sample adult, has record
+2                   Sample adult, no record
+3                   Not selected as sample adult
+4                   No one selected as sample adult
+5                   Armed forces member
+6                   AF member, selected as sample adult
+
+CSTATFLG            Sample child flag
+0                   NIU
+1                   Sample child-has record
+2                   Sample child-no record
+3                   Not selected as sample child
+4                   No one selected as sample child
+5                   Emancipated minor
+
+SEX                 Sex
+1                   Male
+2                   Female
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+SEXORIEN            Sexual orientation
+0                   NIU
+1                   Lesbian or gay
+2                   Straight, that is, not lesbian or gay
+3                   Bisexual
+4                   Something else
+5                   I don't know the answer
+7                   Unknown-refused
+8                   Unknown-not ascertained
+
+MARSTCUR            Current marital status
+0                   NIU
+1                   Married, spouse present
+2                   Married, spouse absent
+3                   Married, spouse in household unknown
+4                   Separated
+5                   Divorced
+6                   Widowed
+7                   Living with partner
+8                   Never married
+9                   Unknown marital status
+
+MARSTLEG            Legal marital status
+00                  NIU
+10                  Married
+11                  Married - Spouse present
+12                  Married - Spouse not in household
+13                  Married - Spouse in household unknown
+20                  Widowed
+30                  Divorced
+40                  Separated
+50                  Never married
+99                  Unknown marital status
+
+PAR1MARCUR          Current marital status of sample child's first residential parent
+0                   NIU
+1                   Married, spouse is present
+2                   Married, spouse is not present
+3                   Married, spouse presence unknown
+4                   Widowed
+5                   Divorced
+6                   Separated
+7                   Living with a partner
+8                   Never married
+9                   Unknown marital status
+
+PAR2MARCUR          Current marital status of sample child's second residential parent
+0                   NIU
+1                   Married, spouse is present
+2                   Married, spouse is not present
+3                   Married, spouse presence unknown
+4                   Widowed
+5                   Divorced
+6                   Separated
+7                   Living with a partner
+8                   Never married
+9                   Unknown marital status
+
+PAR1MARLEG          Legal marital status of sample child's first residential parent
+00                  NIU
+10                  Married
+11                  Married - Spouse present
+12                  Married - Spouse not in household
+13                  Married - Spouse in household unknown
+20                  Widowed
+30                  Divorced
+40                  Separated
+50                  Single/never married
+99                  Unknown legal marital status
+
+PAR2MARLEG          Legal marital status of sample child's second residential parent
+00                  NIU
+10                  Married
+11                  Married - Spouse present
+12                  Married - Spouse not in household
+13                  Married - Spouse in household unknown
+20                  Widowed
+30                  Divorced
+40                  Separated
+50                  Single/never married
+99                  Unknown legal marital status
+
+MARRIEDEV           Ever been married
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-Refused
+8                   Unknown-Not ascertained
+9                   Unknown-Don't know
+
+SPOUSESEX           Sex of sample adult's spouse
+0                   NIU
+1                   Male
+2                   Female
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+SPOUSAGE            Age of sample adult's spouse
+00                  NIU
+20                  20 years or younger
+21                  21
+22                  22
+23                  23
+24                  24
+25                  25
+26                  26
+27                  27
+28                  28
+29                  29
+30                  30
+31                  31
+32                  32
+33                  33
+34                  34
+35                  35
+36                  36
+37                  37
+38                  38
+39                  39
+40                  40
+41                  41
+42                  42
+43                  43
+44                  44
+45                  45
+46                  46
+47                  47
+48                  48
+49                  49
+50                  50
+51                  51
+52                  52
+53                  53
+54                  54
+55                  55
+56                  56
+57                  57
+58                  58
+59                  59
+60                  60
+61                  61
+62                  62
+63                  63
+64                  64
+65                  65
+66                  66
+67                  67
+68                  68
+69                  69
+70                  70
+71                  71
+72                  72
+73                  73
+74                  74
+75                  75
+76                  76
+77                  77
+78                  78
+79                  79
+80                  80
+81                  81
+82                  82
+83                  83
+84                  84
+85                  85+ years
+97                  Unknown - refused
+98                  Unknown - not ascertained
+99                  Unknown - don't know
+
+PRTNRSEX            Sex of sample adult's unmarried partner
+0                   NIU
+1                   Male
+2                   Female
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+PRTNRAGE            Age of sample adult's unmarried partner
+00                  NIU
+20                  20 years or younger
+21                  21
+22                  22
+23                  23
+24                  24
+25                  25
+26                  26
+27                  27
+28                  28
+29                  29
+30                  30
+31                  31
+32                  32
+33                  33
+34                  34
+35                  35
+36                  36
+37                  37
+38                  38
+39                  39
+40                  40
+41                  41
+42                  42
+43                  43
+44                  44
+45                  45
+46                  46
+47                  47
+48                  48
+49                  49
+50                  50
+51                  51
+52                  52
+53                  53
+54                  54
+55                  55
+56                  56
+57                  57
+58                  58
+59                  59
+60                  60
+61                  61
+62                  62
+63                  63
+64                  64
+65                  65
+66                  66
+67                  67
+68                  68
+69                  69
+70                  70
+71                  71
+72                  72
+73                  73
+74                  74
+75                  75
+76                  76
+77                  77
+78                  78
+79                  79
+80                  80
+81                  81
+82                  82
+83                  83
+84                  84
+85                  85+ years
+97                  Unknown - refused
+98                  Unknown - not ascertained
+99                  Unknown - don't know
+
+FAMSIZECAT
+For sample adults and sample children, FAMSIZECAT is an IPUMS recoded variable that reports the number of persons in a family grouped into categories. Beginning in 2019, NCHS has been top-coding both the number of adults (NUMADULTS) and the number of children (FAMKIDNO) in the family.
+
+To account for the top-codes in both the number of adults and children in the family, IPUMS NHIS uses a composite coding system for the FAMSIZECAT variable. The first digit indicates the number of adults in the family and the second digit indicates the number of children in the family. For example, a family with 1 adult and 3+ children would have a code of 13. A family with 2 adults and 2 children would have a code of 22.
+
+RACENEW             Self-reported Race (Post-1997 OMB standards)
+100                 White only
+200                 Black/African American only
+300                 American Indian/Alaska Native only
+400                 Asian only
+500                 Other Race and Multiple Race
+510                 Other Race and Multiple Race (2019-forward: Excluding American Indian/Alaska Native)
+520                 Other Race
+530                 Race Group Not Releasable
+540                 Multiple Race
+541                 Multiple Race (1999-2018: Including American Indian/Alaska Native)
+542                 American Indian/Alaska Native and Any Other Race
+997                 Unknown-Refused
+998                 Unknown-Not ascertained
+999                 Unknown-Don't Know
+
+HISPETH             Hispanic ethnicity
+10                  Not Hispanic/Spanish origin
+20                  Mexican
+21                  Mexican-Mexicano
+22                  Mexicano
+23                  Mexican-American
+24                  Chicano
+30                  Puerto Rican
+40                  Cuban/Cuban American
+50                  Dominican (Republic)
+60                  Other Hispanic
+61                  Central or South American
+62                  Other Latin American, type not specified
+63                  Other Spanish
+64                  Hispanic/Latino/Spanish, non-specific type
+65                  Hispanic/Latino/Spanish, type refused
+66                  Hispanic/Latino/Spanish, type not ascertained
+67                  Hispanic/Spanish, type don't know
+70                  Multiple Hispanic
+90                  Unknown
+91                  Unknown if Hispanic/Spanish origin
+92                  Two origins, unknown which is the main
+93                  Origin unknown, refused or not reported
+99                  NIU
+
+HISPRACE            Hispanic ethnicity and self-reported race
+01                  Hispanic
+02                  Non-Hispanic White
+03                  Non-Hispanic Black/African American
+04                  Non-Hispanic Asian
+05                  Non-Hispanic American Indian/Alaskan Native
+06                  Non-Hispanic American Indian/Alaskan Native and any other group
+07                  Non-Hispanic Other single and multiple races
+97                  Unknown-refused
+98                  Unknown-not ascertained
+99                  Unknown-don't know
+
+YRSINUSG            Number of years spent in the U.S. (grouped year estimate)
+0                   NIU
+1                   Less than 1 year
+2                   1 year to less than 5 years
+3                   5 years to less than 10 years
+4                   10 years to less than 15 years
+5                   15 years or more
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+HISPYN              Hispanic ethnicity, dichotomous
+1                   No, not of Hispanic ethnicity
+2                   Yes, of Hispanic ethnicity
+7                   Unknown--refused
+8                   Unknown--not ascertained
+9                   Unknown--don't know
+
+SASPPHISP           Hispanic ethnicity of sample adult and spouse or partner are the same
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+SAMEHISPCP          Sample child is same Hispanic ethnicity as all residential parents
+0                   NIU
+1                   No
+2                   Yes
+9                   Unknown
+
+SAMEHISPP           All residential parents of the sample child are of the same Hispanic ethnicity
+0                   NIU
+1                   No
+2                   Yes
+9                   Unknown
+
+USBORN              Born in the United States
+10                  No
+11                  No, born in U.S. territory
+12                  No, born outside U.S. and U.S. territories
+20                  Yes, born in U.S.
+96                  NIU
+97                  Unknown-refused
+98                  Unknown-not ascertained
+99                  Unknown-don't know
+
+CITIZEN             U.S. citizenship
+1                   No, not U.S. citizen
+2                   Yes, U.S. citizen
+7                   Unknown--refused
+8                   Unknown--not ascertained
+9                   Unknown--don't know
+
+SASPPRACE           Race of sample adult and spouse or partner are the same
+0                   NIU
+1                   No
+2                   Yes
+9                   Unknown
+
+SAMERACECP          Sample child is same race as all residential parents
+0                   NIU
+1                   No
+2                   Yes
+9                   Unknown
+
+SAMERACEP           All residential parents of the sample child are of the same race
+0                   NIU
+1                   No
+2                   Yes
+9                   Unknown
+
+EDUC                Educational attainment
+000                 NIU
+100                 Grade 12 or less, no high school diploma or equivalent
+101                 Grade 8 or less (no further detail)
+102                 Never attended/kindergarten only
+103                 Grades 1-11 (no further detail)
+104                 Grade 1
+105                 Grade 2
+106                 Grade 3
+107                 Grade 4
+108                 Grade 5
+109                 Grade 6
+110                 Grade 7
+111                 Grade 8
+112                 Grade 9-12, no diploma (no further detail)
+113                 Grade 9
+114                 Grade 10
+115                 Grade 11
+116                 12th grade, no diploma
+200                 High school diploma or GED
+201                 High school graduate
+202                 GED or equivalent
+300                 Some college, no 4yr degree
+301                 Some college, no degree
+302                 AA degree: technical/vocational/occupational
+303                 AA degree: academic program
+400                 Bachelor's degree (BA,AB,BS,BBA)
+500                 Master's, Professional, or Doctoral Degree
+510                 Master's degree (MA,MS,Med,MBA)
+520                 Professional School or Doctoral degree (MD, DDS, DVM, JD, PhD, EdD)
+521                 Professional degree (MD,DDS,DVM,JD)
+522                 Doctoral degree (PhD, EdD)
+530                 Other degree
+996                 No degree, years of education unknown
+997                 Unknown--refused
+998                 Unknown--not ascertained
+999                 Unknown--don't know
+
+OWNERSHIP           Family's home owned or rented
+00                  NIU
+10                  Owned or being bought
+11                  Owned
+12                  Being bought
+20                  Rented
+30                  Other arrangement
+40                  Rent free
+97                  Unknown--refused
+98                  Unknown--not ascertained
+99                  Unknown--don't know
+
+LOWRENT             Family pays lower rent due to government program
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+HOUYRSLIV           Length of time in house or apartment
+0                   NIU
+1                   Less than 1 year
+2                   1 to 3 years
+3                   4 to 10 years
+4                   11 to 20 years
+5                   More than 20 years
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+HOUSCOSTS1Y         Had trouble paying for housing, utilities during past year
+0                   NIU
+1                   No
+2                   Yes
+7                   Refused
+8                   Not ascertained
+9                   Don't know
+
+HYPERTENYR          Had hypertension, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+YDELAYMENTAL        Delayed getting mental health counseling or therapy due to cost, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+DPCOUNSEL           Now sees a counselor, psychiatrist, psychologist, or social worker regularly
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+MHRX                Took medication for emotions/concentration/behavior, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-Refused
+8                   Unknown-Not ascertained
+9                   Unknown-Don't know
+
+ANXIETYEV           Ever told you had any anxiety disorder
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+WORFREQ             How often feel worried, nervous, or anxious
+0                   NIU
+1                   Daily
+2                   Weekly
+3                   Monthly
+4                   A few times a year
+5                   Never
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+WORRX               Take medication for worried, nervous, or anxious feelings
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+WORFEELEVL          Level of worried, nervous, or anxious feelings, last time
+0                   NIU
+1                   A lot
+2                   A little
+3                   Somewhere between a little and a lot
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+GADANX              Feel anxious or nervous: past two weeks
+0                   Not at all
+1                   Several days
+2                   More than half the days
+3                   Nearly every day
+6                   NIU
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+GADWORCTRL          Not able to stop or control worrying: past two weeks
+0                   Not at all
+1                   Several days
+2                   More than half the days
+3                   Nearly every day
+6                   NIU
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+GADSCREEN           GAD-2 screener result
+1                   Positive
+2                   Negative
+8                   Not ascertained
+9                   NIU
+
+DEPFREQ             How often feel depressed
+0                   NIU
+1                   Daily
+2                   Weekly
+3                   Monthly
+4                   A few times a year
+5                   Never
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+DEPRX               Take medication for depression
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+DEPFEELEVL          Level of depression, last time depressed
+0                   NIU
+1                   A little
+2                   A lot
+3                   Somewhere between little and lot
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+PHQSCREEN           PHQ-2 screener result
+1                   Positive
+2                   Negative
+8                   Not ascertained
+9                   NIU
+
+PHQINTR             Little interest in doing things: past two weeks
+0                   Not at all
+1                   Several days
+2                   More than half the days
+3                   Nearly every day
+6                   NIU
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+PHQDEP              Feeling down, depressed, or hopeless: past two weeks
+0                   Not at all
+1                   Several days
+2                   More than half the days
+3                   Nearly every day
+6                   NIU
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+SAWMENT             Saw/talked to mental health professional, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown-refused
+8                   Unknown-not ascertained
+9                   Unknown-don't know
+
+SUPPORTCOMM         Did individual have community support
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+SATISFIED           How satisfied with life
+00                  NIU
+                    Very satisfied:
+11                  Completely Satisfied
+12                  Completely satisfied or very satisfied
+13                  Very Satisfied
+14                  Very satisfied or somewhat satisfied
+                    Satisfied:
+21                  Satisfied
+22                  Somewhat Satisfied
+23                  Somewhat satisfied or a little satisfied
+24                  A little satisfied
+                    Dissatisfied:
+31                  Dissatisfied
+32                  A little or not at all satisfied
+                    Very dissatisfied:
+41                  Very dissatisfied
+42                  Not at all satisfied
+                    N/A:
+97                  Unknown-refused
+98                  Unknown-not ascertained
+99                  Unknown-don't know
+
+VOLWORKYR           Did volunteer work, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Refused
+8                   Not Ascertained
+9                   Don't know(2022-forward) or Unknown (1984)
+
+VOLOTHER            Has done other volunteering work, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Refused
+8                   Not Ascertained
+9                   Don't know
+
+CIVMTG              Has attended a public meeting that discussed a local issue, past 12 months
+0                   NIU
+1                   No
+2                   Yes
+7                   Refused
+8                   Not Ascertained
+9                   Don't know
+
+CIVVOTE             Has voted in the last local elections, past 12 months.
+0                   NIU
+1                   No
+2                   Yes
+7                   Refused
+8                   Not Ascertained
+9                   Don't know
+
+DISRESPCT           How often treated with less courtesy or respect
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+DISSERV             How often receive poor service at restaurant or store
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+DISSMART            How often treated as not smart
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+DISFEAR             How often people act afraid of you
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+DISTHREAT           How often threatend or harassed
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+VIGINSULT           How often prepare for possible insults
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+VIGAPPEAR           How often careful about appearance
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+VIGSAY              How often watch what you say
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+VIGAVOID            How often avoid certain situations and places
+0                   NIU
+1                   At least once a week
+2                   A few times a month
+3                   A few times a year
+4                   Less than once a year
+5                   Never
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+VIOLENEV            Ever been victim of or witnessed violence in neighborhood
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+JAILEV              Ever lived with a parent who was incarcerated
+0                   NIU
+1                   No
+2                   Yes, lived with parent or guardian who was incarcerated after sample child was born
+3                   Yes, was separated from a parent who was incarcerated
+7                   Refused
+8                   Not Ascertained
+9                   Don't Know
+
+MENTDEPEV           Ever lived with anyone mentally ill or severely depressed
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+ALCDRUGEV           Ever lived with anyone with an alcohol or drug problem
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - refused
+8                   Unknown - not ascertained
+9                   Unknown - don't know
+
+ADLTPUTDOWN         Lifetime of being put down by adults in home
+0                   NIU
+1                   No
+2                   Yes
+7                   Refused
+8                   Not Ascertained
+9                   Don't Know
+
+UNFAIRRACE          Ever treated unfairly for race or ethnicity
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - Refused
+8                   Unknown - Not Ascertained
+9                   Unknown - Don't Know
+
+BASENEED            Ever a time where basic needs weren't met
+0                   NIU
+1                   No
+2                   Yes
+7                   Unknown - Refused
+8                   Unknown - Not Ascertained
+9                   Unknown - Don't Know
